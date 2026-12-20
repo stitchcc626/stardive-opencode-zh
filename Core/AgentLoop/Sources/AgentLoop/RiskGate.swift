@@ -70,8 +70,12 @@ enum RiskGate {
 
     private static func risksInChinese(_ element: ScreenElement, vocabulary: [[String]]) -> Bool {
         let text = element.label + " " + element.identifier
-        let words = vocabulary.flatMap { $0 }.filter { $0.contains(where: { $0.unicodeScalars.contains(where: { $0.value > 0x2E80 }) }) }
-        return words.contains { text.contains($0) }
+        let flat: [String] = vocabulary.flatMap { $0 }
+        for word in flat {
+            let isCJK = word.unicodeScalars.contains { $0.value > 0x2E80 }
+            if isCJK && text.contains(word) { return true }
+        }
+        return false
     }
 
     private static func isNeverRisky(_ element: ScreenElement) -> Bool {
