@@ -4,7 +4,7 @@
 //   DEVELOPMENT_TEAM        your Apple developer team identifier
 //   STARDIVE_BUNDLE_PREFIX  a reverse-domain prefix you own; the app becomes <prefix>.stardive
 
-STARDIVE_BUNDLE_PREFIX = com.example
+STARDIVE_BUNDLE_PREFIX = cc.stitchcc
 DEVELOPMENT_TEAM =
 
 #include? "Local.xcconfig"
