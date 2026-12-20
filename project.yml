@@ -2,7 +2,7 @@ name: Stardive
 options:
   developmentLanguage: zh-Hans
   deploymentTarget:
-    iOS: "26.0"
+    iOS: "18.0"
   createIntermediateGroups: true
 packages:
   StardiveProtocol:

@@ -14,7 +14,7 @@ struct ContentView: View {
                     .overlay(alignment: .trailing) {
                         Button("设置", systemImage: "gearshape") { showingSettings = true }
                             .labelStyle(.iconOnly)
-                            .buttonStyle(.glass)
+                            .buttonStyle(.borderedProminent)
                             .buttonBorderShape(.circle)
                             .controlSize(.large)
                             .accessibilityIdentifier("settings")
